@@ -1,0 +1,12 @@
+{
+    "input": {
+        "prompt": "cat",
+        "height": 1024,
+        "width": 1024,
+        "num_images_per_prompt": 1,
+        "num_inference_steps": 4,
+        "negative_prompt": null,
+        "guidance_scale": 7.5,
+        "seed": 0
+    }
+}
